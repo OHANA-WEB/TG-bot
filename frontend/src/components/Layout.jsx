@@ -1,5 +1,5 @@
 import { Outlet, NavLink } from "react-router-dom";
-import { LayoutDashboard, Users, Bot } from "lucide-react";
+import { LayoutDashboard, Users, Bot, FileText } from "lucide-react";
 import { useEffect, useState } from "react";
 import axios from "axios";
 
@@ -8,19 +8,24 @@ const API = `${BACKEND_URL}/api`;
 
 export default function Layout() {
   const [botStatus, setBotStatus] = useState("unknown");
+  const [newApps, setNewApps] = useState(0);
 
   useEffect(() => {
-    const checkBotStatus = async () => {
+    const checkStatus = async () => {
       try {
-        const response = await axios.get(`${API}/bot/status`);
-        setBotStatus(response.data.status);
+        const [botRes, appsRes] = await Promise.all([
+          axios.get(`${API}/bot/status`),
+          axios.get(`${API}/applications/count?status=new`)
+        ]);
+        setBotStatus(botRes.data.status);
+        setNewApps(appsRes.data.count);
       } catch (error) {
         setBotStatus("error");
       }
     };
 
-    checkBotStatus();
-    const interval = setInterval(checkBotStatus, 30000);
+    checkStatus();
+    const interval = setInterval(checkStatus, 30000);
     return () => clearInterval(interval);
   }, []);
 
@@ -63,6 +68,21 @@ export default function Layout() {
           >
             <Users size={20} />
             <span>Users</span>
+          </NavLink>
+          <NavLink
+            to="/applications"
+            className={({ isActive }) =>
+              `nav-link ${isActive ? "active" : ""}`
+            }
+            data-testid="nav-applications"
+          >
+            <FileText size={20} />
+            <span>Applications</span>
+            {newApps > 0 && (
+              <span className="ml-auto bg-rose-500 text-white text-xs px-2 py-0.5 rounded-full">
+                {newApps}
+              </span>
+            )}
           </NavLink>
         </nav>
 
