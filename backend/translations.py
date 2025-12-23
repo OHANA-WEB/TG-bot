@@ -2,356 +2,420 @@
 
 TRANSLATIONS = {
     "en": {
-        "welcome": "👋 Welcome to White Sky!\n\nPlease select your language:",
-        "select_country": "🌍 Please select your country/region:",
-        "select_age": "📅 Please select your age group:",
-        "age_under_17": "Under 17",
-        "age_17_35": "17-35 years",
-        "age_35_plus": "35+ years",
-        "age_rejected": "😔 Unfortunately, our vacancy is only available for people 17 years and older.\n\nThank you for your interest in White Sky! We wish you success in finding a suitable job.",
-        "select_device": "💻 Do you have a computer or laptop for work?",
-        "device_yes": "✅ Yes, I have",
-        "device_no": "❌ No, I don't have",
-        "device_warning": "⚠️ Unfortunately, a computer or laptop is MANDATORY for this job.\n\nWithout proper equipment, you won't be able to work. Please come back when you have a computer or laptop available.\n\nThank you for your interest!",
-        "vacancy_intro": """🎯 Then we want to offer you the position of "Chat Operator".
+        "welcome": "👋 Hey there! Welcome to White Sky! ✨\n\nWe're excited you're here! 🎉\n\nFirst, let's pick your language:",
+        "select_age": "🎂 Awesome! Now tell us — how old are you?",
+        "age_under_17": "👶 Under 17",
+        "age_17_35": "💪 17-35 years",
+        "age_35_plus": "🌟 35+ years",
+        "age_rejected": "😔 Oops! Unfortunately, our vacancy is only for people 17 years and older.\n\nBut hey, don't give up! 💪 Come back when you're 17, and we'll be happy to have you!\n\nWishing you all the best! 🍀",
+        "select_country": "🌍 Great! Where are you from?\n\nPick your country:",
+        "select_device": "💻 One important question!\n\nDo you have a computer or laptop for work?\n\n⚠️ This is essential — without it, you won't be able to work with us!",
+        "device_yes": "✅ Yes, I have one!",
+        "device_no": "❌ No, I don't have one",
+        "device_warning": "😢 Oh no! Unfortunately, a computer or laptop is absolutely REQUIRED for this job.\n\nWithout proper equipment, you simply can't do the work. 💔\n\nBut don't worry — come back when you get a PC or laptop, and we'll be waiting for you! 🤗\n\nGood luck! 🍀",
+        "vacancy_intro": """🎯 Awesome! Let us introduce you to the position of "Chat Operator"! 
 
-In this position, you work completely remotely, in comfortable conditions, without the need to be tied to an office. The work format is simple and clear, and the schedules are convenient.
+🏠 Work completely from HOME — no office, no commute!
+📱 Simple and clear work format
+⏰ Flexible schedules that work for YOU
+🌍 Work from anywhere in the world!
 
-This is a stable online position where you can work from anywhere.""",
-        "salary_info": """💰 The main important advantage is a high salary.
+This is a stable online position where freedom meets opportunity! ✨""",
+        "salary_info": """💰 Now let's talk about the BEST part — your earnings! 🤑
 
-In this vacancy, you can reach an income of $700 and above, even without prior experience. We provide training for beginners, thanks to which you will quickly master the job and be able to earn your first money right from the start.
+💵 You can earn from $700 and UP, even with ZERO experience!
+📚 We provide full training for beginners
+🚀 Start earning from your very first days!
 
-⚠️ The vacancy does NOT require investments!""",
-        "duties_info": """📋 Chat Operator Responsibilities:
-
-💬 Communication in online chats
-Conducting active dialogue and maintaining the interest of the interlocutor.
-
-✉️ Creating and sending letters
-Composing messages and sending them through internal platforms.
-
-📝 Writing creative texts
-Generating interesting, lively and attractive messages.
-
-🔄 Maintaining conversation
-Constant contact with users and developing dialogue in the right direction.
+⚠️ IMPORTANT: This job requires NO investment from you!
 
 💸 Average salary of our employees:
-• 1st month of work: from $600
-• From 2nd month: from $1000""",
-        "not_sure_yet": "🤔 Still not sure? We can tell you how easy it is to start and earn from $1000 already from the second month!",
-        "btn_continue": "✅ Continue",
-        "btn_tell_more": "📖 Tell me more",
-        "select_shift": "🕐 Please select your preferred work shift:",
-        "shift_night": "🌙 Night: 16:00–00:00",
-        "shift_day": "🌆 Day: 07:00–16:00",
-        "request_contact": "📱 Please share your contact so our HR specialist can reach you.\n\nClick the button below to share your phone number:",
-        "btn_share_contact": "📞 Share my contact",
-        "final_summary": """✅ Thank you for completing the application!
+• 1st month: from $600 💵
+• From 2nd month: from $1000 🔥""",
+        "duties_info": """📋 What will you be doing? Let's break it down! 
 
-📋 Your application summary:
-• Country: {country}
-• Age: {age}
-• Device: Available ✅
-• Preferred shift: {shift}
+💬 **Chat Communication**
+Have fun conversations and keep users engaged!
 
-Our HR specialist will contact you soon!
+✉️ **Create & Send Messages**  
+Write and send messages through our platforms
 
-If you have any questions, you can always write to us.""",
-        "hr_notification": """🆕 New application from bot!
+📝 **Creative Writing**
+Come up with interesting, lively, and attractive messages
 
-👤 User: {name}
+🔄 **Keep the Conversation Going**
+Build connections and steer chats in the right direction
+
+Sounds exciting, right? 🎉""",
+        "not_sure_yet": "🤔 Still thinking about it?\n\nWe can show you how easy it is to start and earn $1000+ from your second month! 💪\n\n📺 Watch our video to learn more!",
+        "btn_continue": "✅ Let's Go!",
+        "btn_watch_video": "🎬 Watch Video",
+        "select_shift": "⏰ Pick your preferred work shift!\n\n{shifts}",
+        "shift_day": "☀️ Day Shift: {time}",
+        "shift_night": "🌙 Night Shift: {time}",
+        "video_prompt": "🎬 Watch our vacancy overview video!\n\n👇 Click to watch:\n{video_url}\n\n✅ After watching, confirm below to proceed!",
+        "btn_confirm_watched": "✅ I watched it! Continue",
+        "request_contact": "📱 Almost done! 🎉\n\nShare your contact so our HR team can reach you!\n\n👇 Tap the button below:",
+        "btn_share_contact": "📞 Share My Contact",
+        "final_summary": """🎉 CONGRATULATIONS! You did it! 🎉
+
+📋 Your application:
+• 🌍 Country: {country}
+• 🎂 Age: {age}
+• ⏰ Shift: {shift}
+• 💻 Device: Ready! ✅
+
+✅ Your info has been sent to our HR team!
+📞 They'll contact you very soon!
+
+Can't wait to have you on the team! 🚀💪""",
+        "hr_notification": """🆕 NEW APPLICATION! 🎉
+
+👤 Name: {name}
 📧 Username: @{username}
 📱 Phone: {phone}
 🆔 Telegram ID: {telegram_id}
 
-📋 Application details:
+📋 Details:
 • 🌍 Country: {country}
-• 📅 Age: {age}
-• 🕐 Shift: {shift}
+• 🎂 Age: {age}
+• ⏰ Shift: {shift}
 • 🗣 Language: {language}
 
 ⏰ Time: {timestamp}""",
         "back_to_menu": "⬅️ Back",
-        "main_menu": "📋 Main Menu\n\nWhat would you like to learn about?",
+        "main_menu": "📋 What would you like to do? 😊",
         "btn_about": "ℹ️ About Company",
         "btn_vacancy": "🎬 Watch Video",
-        "btn_apply": "📝 Apply for Job",
+        "btn_apply": "🚀 Apply Now!",
         "btn_language": "🌐 Change Language",
-        "btn_country": "🌍 Change Country",
-        "about_company": """✨ About the company https://whitesky.team/
+        "about_company": """✨ About White Sky ✨
 
-White Sky is an international holding company that has been developing online communication resources and dating platforms for over 10 years.
-We create projects where users can easily find people to chat with and communicate in a convenient format 💬.
-Our team has over 3,500 managers worldwide, and we continue to grow rapidly 🚀.""",
-        "watch_video": "🎬 Watch our vacancy video review:",
-        "contact_shared": "✅ Thank you! Your contact has been received.",
-        "application_sent": "📨 Your application has been sent to our HR team!"
+🌐 https://whitesky.team/
+
+We're an international company that's been rocking the online communication world for 10+ years! 🎉
+
+💬 We create platforms where people connect and chat
+👥 3,500+ managers worldwide and growing!
+🚀 Join our global family!
+
+Ready to be part of something amazing? 💪""",
+        "watch_video": "🎬 Check out our vacancy overview!",
+        "contact_shared": "✅ Got it! Thanks for sharing! 🙏",
+        "application_sent": "📨 Your application is on its way to HR! 🚀",
+        "data_sent_to_hr": "✅ Your data has been sent to our HR specialist! 📨\n\nThey'll reach out to you soon! 🤝"
     },
     "uk": {
-        "welcome": "👋 Ласкаво просимо до White Sky!\n\nБудь ласка, оберіть мову:",
-        "select_country": "🌍 Будь ласка, оберіть вашу країну/регіон:",
-        "select_age": "📅 Будь ласка, оберіть вашу вікову групу:",
-        "age_under_17": "До 17 років",
-        "age_17_35": "17-35 років",
-        "age_35_plus": "35+ років",
-        "age_rejected": "😔 На жаль, наша вакансія доступна лише для людей від 17 років.\n\nДякуємо за інтерес до White Sky! Бажаємо успіхів у пошуку відповідної роботи.",
-        "select_device": "💻 Чи є у вас комп'ютер або ноутбук для роботи?",
-        "device_yes": "✅ Так, є",
+        "welcome": "👋 Привіт! Ласкаво просимо до White Sky! ✨\n\nРаді, що ти тут! 🎉\n\nСпочатку обери мову:",
+        "select_age": "🎂 Супер! Тепер скажи — скільки тобі років?",
+        "age_under_17": "👶 До 17 років",
+        "age_17_35": "💪 17-35 років",
+        "age_35_plus": "🌟 35+ років",
+        "age_rejected": "😔 Ой! На жаль, наша вакансія тільки для людей від 17 років.\n\nАле не здавайся! 💪 Повертайся, коли тобі виповниться 17, і ми будемо раді тебе бачити!\n\nБажаємо успіхів! 🍀",
+        "select_country": "🌍 Чудово! Звідки ти?\n\nОбери свою країну:",
+        "select_device": "💻 Одне важливе питання!\n\nЧи є у тебе комп'ютер або ноутбук для роботи?\n\n⚠️ Це обов'язково — без нього працювати не вийде!",
+        "device_yes": "✅ Так, є!",
         "device_no": "❌ Ні, немає",
-        "device_warning": "⚠️ На жаль, комп'ютер або ноутбук є ОБОВ'ЯЗКОВИМ для цієї роботи.\n\nБез відповідного обладнання ви не зможете працювати. Будь ласка, поверніться, коли матимете комп'ютер або ноутбук.\n\nДякуємо за інтерес!",
-        "vacancy_intro": """🎯 Тоді хочемо тобі запропонувати вакансію "Оператор чату".
+        "device_warning": "😢 Ой лишенько! На жаль, комп'ютер або ноутбук ОБОВ'ЯЗКОВИЙ для цієї роботи.\n\nБез техніки просто неможливо працювати. 💔\n\nАле не хвилюйся — повертайся, коли отримаєш ПК або ноутбук, і ми будемо чекати! 🤗\n\nУдачі! 🍀",
+        "vacancy_intro": """🎯 Круто! Знайомся з вакансією "Оператор чату"! 
 
-На цій посаді ти працюєш повністю дистанційно, у комфортних умовах та без потреби прив'язуватися до офісу. Формат роботи простий і зрозумілий, а графіки — зручні.
+🏠 Працюй повністю з ДОМУ — без офісу!
+📱 Простий і зрозумілий формат роботи
+⏰ Зручні графіки під ТЕБЕ
+🌍 Працюй з будь-якої точки світу!
 
-Це стабільна онлайн-позиція, де ти можеш працювати з будь-якого місця.""",
-        "salary_info": """💰 Основний важливий плюс — висока зарплата.
+Це стабільна онлайн-позиція, де свобода зустрічається з можливостями! ✨""",
+        "salary_info": """💰 А тепер про НАЙКРАЩЕ — твій заробіток! 🤑
 
-На цій вакансії ти зможеш вийти на дохід від 700$ і вище, навіть без попереднього досвіду. Ми забезпечуємо навчання для новачків, завдяки якому ти швидко освоїш роботу й зможеш заробити свої перші гроші вже на старті.
+💵 Можеш заробляти від $700 і ВИЩЕ, навіть БЕЗ досвіду!
+📚 Ми надаємо повне навчання для новачків
+🚀 Почни заробляти з перших днів!
 
-⚠️ Вакансія НЕ потребує вкладень!""",
-        "duties_info": """📋 Обов'язки Оператора Чату:
+⚠️ ВАЖЛИВО: Вакансія НЕ потребує вкладень!
 
-💬 Спілкування в онлайн-чатах
-Ведення активного діалогу та підтримання інтересу співрозмовника.
+💸 Середня зарплата наших працівників:
+• 1-й місяць: від $600 💵
+• З 2-го місяця: від $1000 🔥""",
+        "duties_info": """📋 Що ти будеш робити? Розповідаємо! 
 
-✉️ Створення та розсилання листів
-Формування повідомлень та їх надсилання через внутрішні платформи.
+💬 **Спілкування в чатах**
+Веди цікаві розмови та підтримуй інтерес!
 
-📝 Написання креативних текстів
-Генерація цікавих, живих і привабливих повідомлень.
+✉️ **Створюй та надсилай повідомлення**  
+Пиши та відправляй меседжі через наші платформи
 
-🔄 Підтримка розмови
-Постійний контакт із користувачами та розвиток діалогу в правильному напрямку.
+📝 **Креативне писання**
+Придумуй цікаві, живі та привабливі повідомлення
 
-💸 Середня заробітна плата наших працівників:
-• 1-й місяць роботи: від 600$
-• З 2-го місяця: від 1000$""",
-        "not_sure_yet": "🤔 Ще не впевнений? Можемо розповісти, як легко почати і заробляти від 1000$ вже з другого місяця!",
-        "btn_continue": "✅ Продовжити",
-        "btn_tell_more": "📖 Розкажіть більше",
-        "select_shift": "🕐 Будь ласка, оберіть бажану робочу зміну:",
-        "shift_night": "🌙 Нічна: 16:00–00:00",
-        "shift_day": "🌆 Денна: 07:00–16:00",
-        "request_contact": "📱 Будь ласка, поділіться контактом, щоб наш HR-спеціаліст міг з вами зв'язатися.\n\nНатисніть кнопку нижче, щоб поділитися номером телефону:",
+🔄 **Підтримуй розмову**
+Будуй зв'язки та веди чати в правильному напрямку
+
+Звучить круто, правда? 🎉""",
+        "not_sure_yet": "🤔 Ще думаєш?\n\nМи можемо показати, як легко почати і заробляти $1000+ вже з другого місяця! 💪\n\n📺 Переглянь наше відео!",
+        "btn_continue": "✅ Поїхали!",
+        "btn_watch_video": "🎬 Дивитись відео",
+        "select_shift": "⏰ Обери зручну робочу зміну!\n\n{shifts}",
+        "shift_day": "☀️ Денна: {time}",
+        "shift_night": "🌙 Нічна: {time}",
+        "video_prompt": "🎬 Переглянь наш відеоогляд вакансії!\n\n👇 Натисни, щоб переглянути:\n{video_url}\n\n✅ Після перегляду підтверди нижче!",
+        "btn_confirm_watched": "✅ Переглянув! Продовжити",
+        "request_contact": "📱 Майже готово! 🎉\n\nПоділись контактом, щоб наш HR міг зв'язатися!\n\n👇 Натисни кнопку нижче:",
         "btn_share_contact": "📞 Поділитися контактом",
-        "final_summary": """✅ Дякуємо за заповнення заявки!
+        "final_summary": """🎉 ВІТАЄМО! Ти це зробив! 🎉
 
-📋 Ваша заявка:
-• Країна: {country}
-• Вік: {age}
-• Техніка: Є ✅
-• Бажана зміна: {shift}
+📋 Твоя заявка:
+• 🌍 Країна: {country}
+• 🎂 Вік: {age}
+• ⏰ Зміна: {shift}
+• 💻 Техніка: Є! ✅
 
-Наш HR-спеціаліст зв'яжеться з вами найближчим часом!
+✅ Твої дані відправлені HR-команді!
+📞 Вони зв'яжуться з тобою дуже скоро!
 
-Якщо у вас є питання, ви завжди можете нам написати.""",
-        "hr_notification": """🆕 Нова заявка з бота!
+Чекаємо тебе в команді! 🚀💪""",
+        "hr_notification": """🆕 НОВА ЗАЯВКА! 🎉
 
-👤 Користувач: {name}
+👤 Ім'я: {name}
 📧 Username: @{username}
 📱 Телефон: {phone}
 🆔 Telegram ID: {telegram_id}
 
-📋 Деталі заявки:
+📋 Деталі:
 • 🌍 Країна: {country}
-• 📅 Вік: {age}
-• 🕐 Зміна: {shift}
+• 🎂 Вік: {age}
+• ⏰ Зміна: {shift}
 • 🗣 Мова: {language}
 
 ⏰ Час: {timestamp}""",
         "back_to_menu": "⬅️ Назад",
-        "main_menu": "📋 Головне меню\n\nЩо ви хотіли б дізнатися?",
+        "main_menu": "📋 Що хочеш зробити? 😊",
         "btn_about": "ℹ️ Про компанію",
-        "btn_vacancy": "🎬 Дивитися відео",
-        "btn_apply": "📝 Подати заявку",
+        "btn_vacancy": "🎬 Дивитись відео",
+        "btn_apply": "🚀 Подати заявку!",
         "btn_language": "🌐 Змінити мову",
-        "btn_country": "🌍 Змінити країну",
-        "about_company": """✨ Про компанію https://whitesky.team/
+        "about_company": """✨ Про White Sky ✨
 
-White Sky — міжнародна холдингова компанія, яка вже понад 10 років розвиває онлайн-комунікаційні ресурси та платформи для знайомств.
-Ми створюємо проєкти, де користувачі можуть легко знайти співрозмовників та спілкуватися у зручному форматі 💬.
-Наша команда налічує понад 3500 менеджерів по всьому світу, і ми продовжуємо стрімко зростати 🚀.""",
-        "watch_video": "🎬 Дивіться наш відеоогляд вакансії:",
-        "contact_shared": "✅ Дякуємо! Ваш контакт отримано.",
-        "application_sent": "📨 Вашу заявку надіслано нашій HR-команді!"
+🌐 https://whitesky.team/
+
+Ми міжнародна компанія, яка вже 10+ років розвиває онлайн-комунікації! 🎉
+
+💬 Створюємо платформи, де люди знайомляться та спілкуються
+👥 3500+ менеджерів по всьому світу і зростаємо!
+🚀 Приєднуйся до нашої глобальної родини!
+
+Готовий стати частиною чогось крутого? 💪""",
+        "watch_video": "🎬 Переглянь наш огляд вакансії!",
+        "contact_shared": "✅ Отримали! Дякуємо! 🙏",
+        "application_sent": "📨 Твоя заявка вже летить до HR! 🚀",
+        "data_sent_to_hr": "✅ Твої дані передані HR-спеціалісту! 📨\n\nВони зв'яжуться з тобою найближчим часом! 🤝"
     },
     "ru": {
-        "welcome": "👋 Добро пожаловать в White Sky!\n\nПожалуйста, выберите язык:",
-        "select_country": "🌍 Пожалуйста, выберите вашу страну/регион:",
-        "select_age": "📅 Пожалуйста, выберите вашу возрастную группу:",
-        "age_under_17": "До 17 лет",
-        "age_17_35": "17-35 лет",
-        "age_35_plus": "35+ лет",
-        "age_rejected": "😔 К сожалению, наша вакансия доступна только для людей от 17 лет.\n\nСпасибо за интерес к White Sky! Желаем успехов в поиске подходящей работы.",
-        "select_device": "💻 Есть ли у вас компьютер или ноутбук для работы?",
-        "device_yes": "✅ Да, есть",
+        "welcome": "👋 Привет! Добро пожаловать в White Sky! ✨\n\nРады, что ты здесь! 🎉\n\nСначала выбери язык:",
+        "select_age": "🎂 Супер! Теперь скажи — сколько тебе лет?",
+        "age_under_17": "👶 До 17 лет",
+        "age_17_35": "💪 17-35 лет",
+        "age_35_plus": "🌟 35+ лет",
+        "age_rejected": "😔 Упс! К сожалению, наша вакансия только для людей от 17 лет.\n\nНо не сдавайся! 💪 Возвращайся, когда тебе исполнится 17, и мы будем рады тебя видеть!\n\nУдачи! 🍀",
+        "select_country": "🌍 Отлично! Откуда ты?\n\nВыбери свою страну:",
+        "select_device": "💻 Один важный вопрос!\n\nЕсть ли у тебя компьютер или ноутбук для работы?\n\n⚠️ Это обязательно — без него работать не получится!",
+        "device_yes": "✅ Да, есть!",
         "device_no": "❌ Нет",
-        "device_warning": "⚠️ К сожалению, компьютер или ноутбук ОБЯЗАТЕЛЕН для этой работы.\n\nБез соответствующего оборудования вы не сможете работать. Пожалуйста, вернитесь, когда у вас будет компьютер или ноутбук.\n\nСпасибо за интерес!",
-        "vacancy_intro": """🎯 Тогда хотим предложить тебе вакансию "Оператор чата".
+        "device_warning": "😢 Ой! К сожалению, компьютер или ноутбук ОБЯЗАТЕЛЕН для этой работы.\n\nБез техники просто невозможно работать. 💔\n\nНо не переживай — возвращайся, когда получишь ПК или ноутбук, и мы будем ждать! 🤗\n\nУдачи! 🍀",
+        "vacancy_intro": """🎯 Круто! Знакомься с вакансией "Оператор чата"! 
 
-На этой должности ты работаешь полностью дистанционно, в комфортных условиях и без необходимости привязываться к офису. Формат работы простой и понятный, а графики — удобные.
+🏠 Работай полностью из ДОМА — без офиса!
+📱 Простой и понятный формат работы
+⏰ Удобные графики под ТЕБЯ
+🌍 Работай из любой точки мира!
 
-Это стабильная онлайн-позиция, где ты можешь работать из любого места.""",
-        "salary_info": """💰 Основной важный плюс — высокая зарплата.
+Это стабильная онлайн-позиция, где свобода встречается с возможностями! ✨""",
+        "salary_info": """💰 А теперь о САМОМ ЛУЧШЕМ — твой заработок! 🤑
 
-На этой вакансии ты сможешь выйти на доход от 700$ и выше, даже без предыдущего опыта. Мы обеспечиваем обучение для новичков, благодаря которому ты быстро освоишь работу и сможешь заработать свои первые деньги уже на старте.
+💵 Можешь зарабатывать от $700 и ВЫШЕ, даже БЕЗ опыта!
+📚 Мы предоставляем полное обучение для новичков
+🚀 Начни зарабатывать с первых дней!
 
-⚠️ Вакансия НЕ требует вложений!""",
-        "duties_info": """📋 Обязанности Оператора Чата:
+⚠️ ВАЖНО: Вакансия НЕ требует вложений!
 
-💬 Общение в онлайн-чатах
-Ведение активного диалога и поддержание интереса собеседника.
+💸 Средняя зарплата наших сотрудников:
+• 1-й месяц: от $600 💵
+• Со 2-го месяца: от $1000 🔥""",
+        "duties_info": """📋 Что ты будешь делать? Рассказываем! 
 
-✉️ Создание и рассылка писем
-Формирование сообщений и их отправка через внутренние платформы.
+💬 **Общение в чатах**
+Веди интересные разговоры и поддерживай интерес!
 
-📝 Написание креативных текстов
-Генерация интересных, живых и привлекательных сообщений.
+✉️ **Создавай и отправляй сообщения**  
+Пиши и отправляй месседжи через наши платформы
 
-🔄 Поддержка разговора
-Постоянный контакт с пользователями и развитие диалога в правильном направлении.
+📝 **Креативное написание**
+Придумывай интересные, живые и привлекательные сообщения
 
-💸 Средняя заработная плата наших сотрудников:
-• 1-й месяц работы: от 600$
-• Со 2-го месяца: от 1000$""",
-        "not_sure_yet": "🤔 Ещё не уверен? Можем рассказать, как легко начать и зарабатывать от 1000$ уже со второго месяца!",
-        "btn_continue": "✅ Продолжить",
-        "btn_tell_more": "📖 Расскажите больше",
-        "select_shift": "🕐 Пожалуйста, выберите желаемую рабочую смену:",
-        "shift_night": "🌙 Ночная: 16:00–00:00",
-        "shift_day": "🌆 Дневная: 07:00–16:00",
-        "request_contact": "📱 Пожалуйста, поделитесь контактом, чтобы наш HR-специалист мог с вами связаться.\n\nНажмите кнопку ниже, чтобы поделиться номером телефона:",
+🔄 **Поддерживай разговор**
+Строй связи и веди чаты в правильном направлении
+
+Звучит круто, правда? 🎉""",
+        "not_sure_yet": "🤔 Ещё думаешь?\n\nМы можем показать, как легко начать и зарабатывать $1000+ уже со второго месяца! 💪\n\n📺 Посмотри наше видео!",
+        "btn_continue": "✅ Поехали!",
+        "btn_watch_video": "🎬 Смотреть видео",
+        "select_shift": "⏰ Выбери удобную рабочую смену!\n\n{shifts}",
+        "shift_day": "☀️ Дневная: {time}",
+        "shift_night": "🌙 Ночная: {time}",
+        "video_prompt": "🎬 Посмотри наш видеообзор вакансии!\n\n👇 Нажми, чтобы посмотреть:\n{video_url}\n\n✅ После просмотра подтверди ниже!",
+        "btn_confirm_watched": "✅ Посмотрел! Продолжить",
+        "request_contact": "📱 Почти готово! 🎉\n\nПоделись контактом, чтобы наш HR мог связаться!\n\n👇 Нажми кнопку ниже:",
         "btn_share_contact": "📞 Поделиться контактом",
-        "final_summary": """✅ Спасибо за заполнение заявки!
+        "final_summary": """🎉 ПОЗДРАВЛЯЕМ! Ты это сделал! 🎉
 
-📋 Ваша заявка:
-• Страна: {country}
-• Возраст: {age}
-• Техника: Есть ✅
-• Желаемая смена: {shift}
+📋 Твоя заявка:
+• 🌍 Страна: {country}
+• 🎂 Возраст: {age}
+• ⏰ Смена: {shift}
+• 💻 Техника: Есть! ✅
 
-Наш HR-специалист свяжется с вами в ближайшее время!
+✅ Твои данные отправлены HR-команде!
+📞 Они свяжутся с тобой очень скоро!
 
-Если у вас есть вопросы, вы всегда можете нам написать.""",
-        "hr_notification": """🆕 Новая заявка из бота!
+Ждём тебя в команде! 🚀💪""",
+        "hr_notification": """🆕 НОВАЯ ЗАЯВКА! 🎉
 
-👤 Пользователь: {name}
+👤 Имя: {name}
 📧 Username: @{username}
 📱 Телефон: {phone}
 🆔 Telegram ID: {telegram_id}
 
-📋 Детали заявки:
+📋 Детали:
 • 🌍 Страна: {country}
-• 📅 Возраст: {age}
-• 🕐 Смена: {shift}
+• 🎂 Возраст: {age}
+• ⏰ Смена: {shift}
 • 🗣 Язык: {language}
 
 ⏰ Время: {timestamp}""",
         "back_to_menu": "⬅️ Назад",
-        "main_menu": "📋 Главное меню\n\nЧто вы хотели бы узнать?",
+        "main_menu": "📋 Что хочешь сделать? 😊",
         "btn_about": "ℹ️ О компании",
         "btn_vacancy": "🎬 Смотреть видео",
-        "btn_apply": "📝 Подать заявку",
+        "btn_apply": "🚀 Подать заявку!",
         "btn_language": "🌐 Сменить язык",
-        "btn_country": "🌍 Сменить страну",
-        "about_company": """✨ О компании https://whitesky.team/
+        "about_company": """✨ О White Sky ✨
 
-White Sky — международная холдинговая компания, которая уже более 10 лет развивает онлайн-коммуникационные ресурсы и платформы для знакомств.
-Мы создаём проекты, где пользователи могут легко найти собеседников и общаться в удобном формате 💬.
-Наша команда насчитывает более 3500 менеджеров по всему миру, и мы продолжаем стремительно расти 🚀.""",
-        "watch_video": "🎬 Смотрите наш видеообзор вакансии:",
-        "contact_shared": "✅ Спасибо! Ваш контакт получен.",
-        "application_sent": "📨 Ваша заявка отправлена нашей HR-команде!"
+🌐 https://whitesky.team/
+
+Мы международная компания, которая уже 10+ лет развивает онлайн-коммуникации! 🎉
+
+💬 Создаём платформы, где люди знакомятся и общаются
+👥 3500+ менеджеров по всему миру и растём!
+🚀 Присоединяйся к нашей глобальной семье!
+
+Готов стать частью чего-то крутого? 💪""",
+        "watch_video": "🎬 Посмотри наш обзор вакансии!",
+        "contact_shared": "✅ Получили! Спасибо! 🙏",
+        "application_sent": "📨 Твоя заявка уже летит к HR! 🚀",
+        "data_sent_to_hr": "✅ Твои данные переданы HR-специалисту! 📨\n\nОни свяжутся с тобой в ближайшее время! 🤝"
     },
     "es": {
-        "welcome": "👋 ¡Bienvenido a White Sky!\n\nPor favor, selecciona tu idioma:",
-        "select_country": "🌍 Por favor, selecciona tu país/región:",
-        "select_age": "📅 Por favor, selecciona tu grupo de edad:",
-        "age_under_17": "Menor de 17 años",
-        "age_17_35": "17-35 años",
-        "age_35_plus": "35+ años",
-        "age_rejected": "😔 Desafortunadamente, nuestra vacante solo está disponible para personas de 17 años o más.\n\n¡Gracias por tu interés en White Sky! Te deseamos éxito en la búsqueda de un trabajo adecuado.",
-        "select_device": "💻 ¿Tienes una computadora o laptop para trabajar?",
-        "device_yes": "✅ Sí, tengo",
+        "welcome": "👋 ¡Hola! ¡Bienvenido a White Sky! ✨\n\n¡Nos alegra que estés aquí! 🎉\n\nPrimero, elige tu idioma:",
+        "select_age": "🎂 ¡Genial! Ahora dinos — ¿cuántos años tienes?",
+        "age_under_17": "👶 Menor de 17",
+        "age_17_35": "💪 17-35 años",
+        "age_35_plus": "🌟 35+ años",
+        "age_rejected": "😔 ¡Ups! Desafortunadamente, nuestra vacante es solo para mayores de 17 años.\n\n¡Pero no te rindas! 💪 ¡Vuelve cuando tengas 17 y estaremos encantados de recibirte!\n\n¡Buena suerte! 🍀",
+        "select_country": "🌍 ¡Excelente! ¿De dónde eres?\n\nElige tu país:",
+        "select_device": "💻 ¡Una pregunta importante!\n\n¿Tienes computadora o laptop para trabajar?\n\n⚠️ ¡Es esencial — sin ella no podrás trabajar con nosotros!",
+        "device_yes": "✅ ¡Sí, tengo!",
         "device_no": "❌ No tengo",
-        "device_warning": "⚠️ Desafortunadamente, una computadora o laptop es OBLIGATORIA para este trabajo.\n\nSin el equipo adecuado, no podrás trabajar. Por favor, vuelve cuando tengas una computadora o laptop disponible.\n\n¡Gracias por tu interés!",
-        "vacancy_intro": """🎯 Entonces queremos ofrecerte el puesto de "Operador de Chat".
+        "device_warning": "😢 ¡Oh no! Desafortunadamente, una computadora o laptop es OBLIGATORIA para este trabajo.\n\nSin el equipo adecuado, simplemente no puedes hacer el trabajo. 💔\n\n¡Pero no te preocupes — vuelve cuando tengas una PC o laptop y te estaremos esperando! 🤗\n\n¡Buena suerte! 🍀",
+        "vacancy_intro": """🎯 ¡Genial! ¡Te presentamos el puesto de "Operador de Chat"! 
 
-En este puesto, trabajas completamente de forma remota, en condiciones cómodas, sin necesidad de estar atado a una oficina. El formato de trabajo es simple y claro, y los horarios son convenientes.
+🏠 ¡Trabaja completamente desde CASA — sin oficina!
+📱 Formato de trabajo simple y claro
+⏰ ¡Horarios flexibles para TI!
+🌍 ¡Trabaja desde cualquier parte del mundo!
 
-Esta es una posición en línea estable donde puedes trabajar desde cualquier lugar.""",
-        "salary_info": """💰 La principal ventaja importante es un salario alto.
+¡Es una posición online estable donde la libertad se encuentra con las oportunidades! ✨""",
+        "salary_info": """💰 ¡Ahora hablemos de lo MEJOR — tus ganancias! 🤑
 
-En esta vacante, puedes alcanzar ingresos de $700 o más, incluso sin experiencia previa. Proporcionamos capacitación para principiantes, gracias a la cual dominarás rápidamente el trabajo y podrás ganar tu primer dinero desde el principio.
+💵 ¡Puedes ganar desde $700 y MÁS, incluso SIN experiencia!
+📚 Proporcionamos capacitación completa para principiantes
+🚀 ¡Empieza a ganar desde tus primeros días!
 
-⚠️ ¡La vacante NO requiere inversiones!""",
-        "duties_info": """📋 Responsabilidades del Operador de Chat:
-
-💬 Comunicación en chats en línea
-Llevar a cabo un diálogo activo y mantener el interés del interlocutor.
-
-✉️ Creación y envío de cartas
-Composición de mensajes y envío a través de plataformas internas.
-
-📝 Escritura de textos creativos
-Generación de mensajes interesantes, vivos y atractivos.
-
-🔄 Mantenimiento de la conversación
-Contacto constante con usuarios y desarrollo del diálogo en la dirección correcta.
+⚠️ ¡IMPORTANTE: Este trabajo NO requiere inversión!
 
 💸 Salario promedio de nuestros empleados:
-• 1er mes de trabajo: desde $600
-• Desde el 2do mes: desde $1000""",
-        "not_sure_yet": "🤔 ¿Todavía no estás seguro? ¡Podemos contarte lo fácil que es comenzar y ganar desde $1000 ya desde el segundo mes!",
-        "btn_continue": "✅ Continuar",
-        "btn_tell_more": "📖 Cuéntame más",
-        "select_shift": "🕐 Por favor, selecciona tu turno de trabajo preferido:",
-        "shift_night": "🌙 Noche: 16:00–00:00",
-        "shift_day": "🌆 Día: 07:00–16:00",
-        "request_contact": "📱 Por favor, comparte tu contacto para que nuestro especialista de HR pueda comunicarse contigo.\n\nHaz clic en el botón de abajo para compartir tu número de teléfono:",
+• 1er mes: desde $600 💵
+• Desde el 2do mes: desde $1000 🔥""",
+        "duties_info": """📋 ¿Qué harás? ¡Te lo contamos! 
+
+💬 **Comunicación en chats**
+¡Ten conversaciones divertidas y mantén a los usuarios enganchados!
+
+✉️ **Crea y envía mensajes**  
+Escribe y envía mensajes a través de nuestras plataformas
+
+📝 **Escritura creativa**
+Crea mensajes interesantes, vivos y atractivos
+
+🔄 **Mantén la conversación**
+Construye conexiones y dirige los chats en la dirección correcta
+
+¿Suena emocionante, verdad? 🎉""",
+        "not_sure_yet": "🤔 ¿Todavía lo piensas?\n\n¡Te mostramos lo fácil que es empezar y ganar $1000+ desde el segundo mes! 💪\n\n📺 ¡Mira nuestro video!",
+        "btn_continue": "✅ ¡Vamos!",
+        "btn_watch_video": "🎬 Ver video",
+        "select_shift": "⏰ ¡Elige tu turno de trabajo preferido!\n\n{shifts}",
+        "shift_day": "☀️ Día: {time}",
+        "shift_night": "🌙 Noche: {time}",
+        "video_prompt": "🎬 ¡Mira nuestro video de la vacante!\n\n👇 Haz clic para ver:\n{video_url}\n\n✅ ¡Después de ver, confirma abajo!",
+        "btn_confirm_watched": "✅ ¡Lo vi! Continuar",
+        "request_contact": "📱 ¡Casi listo! 🎉\n\n¡Comparte tu contacto para que nuestro equipo de HR pueda comunicarse!\n\n👇 Toca el botón de abajo:",
         "btn_share_contact": "📞 Compartir mi contacto",
-        "final_summary": """✅ ¡Gracias por completar la solicitud!
+        "final_summary": """🎉 ¡FELICITACIONES! ¡Lo lograste! 🎉
 
-📋 Resumen de tu solicitud:
-• País: {country}
-• Edad: {age}
-• Dispositivo: Disponible ✅
-• Turno preferido: {shift}
+📋 Tu solicitud:
+• 🌍 País: {country}
+• 🎂 Edad: {age}
+• ⏰ Turno: {shift}
+• 💻 Dispositivo: ¡Listo! ✅
 
-¡Nuestro especialista de HR se comunicará contigo pronto!
+✅ ¡Tu info ha sido enviada a nuestro equipo de HR!
+📞 ¡Te contactarán muy pronto!
 
-Si tienes alguna pregunta, siempre puedes escribirnos.""",
-        "hr_notification": """🆕 ¡Nueva solicitud del bot!
+¡No podemos esperar a tenerte en el equipo! 🚀💪""",
+        "hr_notification": """🆕 ¡NUEVA SOLICITUD! 🎉
 
-👤 Usuario: {name}
+👤 Nombre: {name}
 📧 Username: @{username}
 📱 Teléfono: {phone}
 🆔 Telegram ID: {telegram_id}
 
-📋 Detalles de la solicitud:
+📋 Detalles:
 • 🌍 País: {country}
-• 📅 Edad: {age}
-• 🕐 Turno: {shift}
+• 🎂 Edad: {age}
+• ⏰ Turno: {shift}
 • 🗣 Idioma: {language}
 
 ⏰ Hora: {timestamp}""",
         "back_to_menu": "⬅️ Atrás",
-        "main_menu": "📋 Menú Principal\n\n¿Qué te gustaría saber?",
-        "btn_about": "ℹ️ Sobre la Empresa",
-        "btn_vacancy": "🎬 Ver Video",
-        "btn_apply": "📝 Solicitar Empleo",
-        "btn_language": "🌐 Cambiar Idioma",
-        "btn_country": "🌍 Cambiar País",
-        "about_company": """✨ Sobre la empresa https://whitesky.team/
+        "main_menu": "📋 ¿Qué quieres hacer? 😊",
+        "btn_about": "ℹ️ Sobre la empresa",
+        "btn_vacancy": "🎬 Ver video",
+        "btn_apply": "🚀 ¡Aplicar ahora!",
+        "btn_language": "🌐 Cambiar idioma",
+        "about_company": """✨ Sobre White Sky ✨
 
-White Sky es una empresa holding internacional que ha estado desarrollando recursos de comunicación en línea y plataformas de citas durante más de 10 años.
-Creamos proyectos donde los usuarios pueden encontrar fácilmente personas con quienes chatear y comunicarse en un formato conveniente 💬.
-Nuestro equipo cuenta con más de 3,500 gerentes en todo el mundo, y continuamos creciendo rápidamente 🚀.""",
-        "watch_video": "🎬 Mira nuestra video reseña de la vacante:",
-        "contact_shared": "✅ ¡Gracias! Tu contacto ha sido recibido.",
-        "application_sent": "📨 ¡Tu solicitud ha sido enviada a nuestro equipo de HR!"
+🌐 https://whitesky.team/
+
+¡Somos una empresa internacional que lleva 10+ años en el mundo de las comunicaciones online! 🎉
+
+💬 Creamos plataformas donde las personas se conectan y chatean
+👥 ¡3500+ gerentes en todo el mundo y creciendo!
+🚀 ¡Únete a nuestra familia global!
+
+¿Listo para ser parte de algo increíble? 💪""",
+        "watch_video": "🎬 ¡Mira nuestro resumen de la vacante!",
+        "contact_shared": "✅ ¡Recibido! ¡Gracias! 🙏",
+        "application_sent": "📨 ¡Tu solicitud ya va camino a HR! 🚀",
+        "data_sent_to_hr": "✅ ¡Tus datos han sido enviados al especialista de HR! 📨\n\n¡Te contactarán pronto! 🤝"
     }
 }
 
@@ -362,25 +426,50 @@ LANGUAGES = {
     "es": "🇪🇸 Español"
 }
 
+# Country data with video and localized shift times
+# Base times are Ukraine: Day 14:00-23:00, Night 23:00-08:00
 COUNTRIES = {
-    "ukraine": {"name": {"en": "🇺🇦 Ukraine", "uk": "🇺🇦 Україна", "ru": "🇺🇦 Украина", "es": "🇺🇦 Ucrania"}, "video": "https://youtu.be/tMeCqp0jCQE"},
-    "india": {"name": {"en": "🇮🇳 India", "uk": "🇮🇳 Індія", "ru": "🇮🇳 Индия", "es": "🇮🇳 India"}, "video": "https://youtu.be/Ovp8hJF4pOw"},
-    "nigeria": {"name": {"en": "🇳🇬 Nigeria", "uk": "🇳🇬 Нігерія", "ru": "🇳🇬 Нигерия", "es": "🇳🇬 Nigeria"}, "video": "https://youtu.be/Ovp8hJF4pOw"},
-    "venezuela": {"name": {"en": "🇻🇪 Venezuela", "uk": "🇻🇪 Венесуела", "ru": "🇻🇪 Венесуэла", "es": "🇻🇪 Venezuela"}, "video": "https://youtu.be/Ovp8hJF4pOw"},
-    "argentina": {"name": {"en": "🇦🇷 Argentina", "uk": "🇦🇷 Аргентина", "ru": "🇦🇷 Аргентина", "es": "🇦🇷 Argentina"}, "video": "https://youtu.be/Ovp8hJF4pOw"},
-    "kazakhstan": {"name": {"en": "🇰🇿 Kazakhstan", "uk": "🇰🇿 Казахстан", "ru": "🇰🇿 Казахстан", "es": "🇰🇿 Kazajistán"}, "video": "https://youtu.be/j9lNkJJGNH8"},
-    "georgia": {"name": {"en": "🇬🇪 Georgia", "uk": "🇬🇪 Грузія", "ru": "🇬🇪 Грузия", "es": "🇬🇪 Georgia"}, "video": "https://youtu.be/j9lNkJJGNH8"}
+    "ukraine": {
+        "name": {"en": "🇺🇦 Ukraine", "uk": "🇺🇦 Україна", "ru": "🇺🇦 Украина", "es": "🇺🇦 Ucrania"},
+        "video": "https://youtu.be/tMeCqp0jCQE",
+        "shifts": {"day": "14:00 – 23:00", "night": "23:00 – 08:00"}
+    },
+    "india": {
+        "name": {"en": "🇮🇳 India", "uk": "🇮🇳 Індія", "ru": "🇮🇳 Индия", "es": "🇮🇳 India"},
+        "video": "https://youtu.be/Ovp8hJF4pOw",
+        "shifts": {"day": "17:30 – 02:30", "night": "02:30 – 11:30"}  # UTC+5:30
+    },
+    "nigeria": {
+        "name": {"en": "🇳🇬 Nigeria", "uk": "🇳🇬 Нігерія", "ru": "🇳🇬 Нигерия", "es": "🇳🇬 Nigeria"},
+        "video": "https://youtu.be/Ovp8hJF4pOw",
+        "shifts": {"day": "13:00 – 22:00", "night": "22:00 – 07:00"}  # UTC+1
+    },
+    "venezuela": {
+        "name": {"en": "🇻🇪 Venezuela", "uk": "🇻🇪 Венесуела", "ru": "🇻🇪 Венесуэла", "es": "🇻🇪 Venezuela"},
+        "video": "https://youtu.be/Ovp8hJF4pOw",
+        "shifts": {"day": "08:00 – 17:00", "night": "17:00 – 02:00"}  # UTC-4
+    },
+    "argentina": {
+        "name": {"en": "🇦🇷 Argentina", "uk": "🇦🇷 Аргентина", "ru": "🇦🇷 Аргентина", "es": "🇦🇷 Argentina"},
+        "video": "https://youtu.be/Ovp8hJF4pOw",
+        "shifts": {"day": "09:00 – 18:00", "night": "18:00 – 03:00"}  # UTC-3
+    },
+    "kazakhstan": {
+        "name": {"en": "🇰🇿 Kazakhstan", "uk": "🇰🇿 Казахстан", "ru": "🇰🇿 Казахстан", "es": "🇰🇿 Kazajistán"},
+        "video": "https://youtu.be/j9lNkJJGNH8",
+        "shifts": {"day": "17:00 – 02:00", "night": "02:00 – 11:00"}  # UTC+5
+    },
+    "georgia": {
+        "name": {"en": "🇬🇪 Georgia", "uk": "🇬🇪 Грузія", "ru": "🇬🇪 Грузия", "es": "🇬🇪 Georgia"},
+        "video": "https://youtu.be/j9lNkJJGNH8",
+        "shifts": {"day": "16:00 – 01:00", "night": "01:00 – 10:00"}  # UTC+4
+    }
 }
 
 AGE_GROUPS = {
-    "under_17": {"en": "Under 17", "uk": "До 17 років", "ru": "До 17 лет", "es": "Menor de 17 años"},
+    "under_17": {"en": "Under 17", "uk": "До 17 років", "ru": "До 17 лет", "es": "Menor de 17"},
     "17_35": {"en": "17-35 years", "uk": "17-35 років", "ru": "17-35 лет", "es": "17-35 años"},
     "35_plus": {"en": "35+ years", "uk": "35+ років", "ru": "35+ лет", "es": "35+ años"}
-}
-
-SHIFTS = {
-    "night": {"en": "🌙 Night: 16:00–00:00", "uk": "🌙 Нічна: 16:00–00:00", "ru": "🌙 Ночная: 16:00–00:00", "es": "🌙 Noche: 16:00–00:00"},
-    "day": {"en": "🌆 Day: 07:00–16:00", "uk": "🌆 Денна: 07:00–16:00", "ru": "🌆 Дневная: 07:00–16:00", "es": "🌆 Día: 07:00–16:00"}
 }
 
 def get_text(lang: str, key: str) -> str:
@@ -395,10 +484,17 @@ def get_country_video(country: str) -> str:
     """Get YouTube video URL for a country"""
     return COUNTRIES.get(country, {}).get("video", "https://youtu.be/Ovp8hJF4pOw")
 
+def get_country_shifts(country: str) -> dict:
+    """Get shift times for a country"""
+    return COUNTRIES.get(country, COUNTRIES["ukraine"]).get("shifts", {"day": "14:00 – 23:00", "night": "23:00 – 08:00"})
+
 def get_age_label(age_key: str, lang: str) -> str:
     """Get age group label in the specified language"""
     return AGE_GROUPS.get(age_key, {}).get(lang, age_key)
 
-def get_shift_label(shift_key: str, lang: str) -> str:
-    """Get shift label in the specified language"""
-    return SHIFTS.get(shift_key, {}).get(lang, shift_key)
+def format_shift_text(lang: str, country: str) -> str:
+    """Format shift selection text with country-specific times"""
+    shifts = get_country_shifts(country)
+    day_text = get_text(lang, "shift_day").format(time=shifts["day"])
+    night_text = get_text(lang, "shift_night").format(time=shifts["night"])
+    return f"{day_text}\n{night_text}"
