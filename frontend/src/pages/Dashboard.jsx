@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import axios from "axios";
 import { Card, CardContent, CardHeader, CardTitle } from "../components/ui/card";
-import { Users, Globe, Languages, Activity } from "lucide-react";
+import { Users, Globe, Languages, Activity, FileText, ClipboardList } from "lucide-react";
 import {
   BarChart,
   Bar,
@@ -95,7 +95,7 @@ export default function Dashboard() {
       </div>
 
       {/* Stats Cards */}
-      <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mb-8">
+      <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-6 gap-6 mb-8">
         <Card className="stat-card card-hover" data-testid="stat-total-users">
           <CardContent className="pt-6">
             <div className="flex items-center justify-between">
@@ -155,6 +155,38 @@ export default function Dashboard() {
               </div>
               <div className="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center">
                 <Activity className="text-purple-600" size={24} />
+              </div>
+            </div>
+          </CardContent>
+        </Card>
+
+        <Card className="stat-card card-hover" data-testid="stat-applications">
+          <CardContent className="pt-6">
+            <div className="flex items-center justify-between">
+              <div>
+                <p className="text-sm font-medium text-slate-500">Total Applications</p>
+                <p className="text-3xl font-bold text-slate-900 mt-1">
+                  {stats?.total_applications || 0}
+                </p>
+              </div>
+              <div className="w-12 h-12 bg-rose-100 rounded-lg flex items-center justify-center">
+                <FileText className="text-rose-600" size={24} />
+              </div>
+            </div>
+          </CardContent>
+        </Card>
+
+        <Card className="stat-card card-hover" data-testid="stat-new-applications">
+          <CardContent className="pt-6">
+            <div className="flex items-center justify-between">
+              <div>
+                <p className="text-sm font-medium text-slate-500">New Applications</p>
+                <p className="text-3xl font-bold text-slate-900 mt-1">
+                  {stats?.new_applications || 0}
+                </p>
+              </div>
+              <div className="w-12 h-12 bg-teal-100 rounded-lg flex items-center justify-center">
+                <ClipboardList className="text-teal-600" size={24} />
               </div>
             </div>
           </CardContent>
