@@ -266,6 +266,13 @@ def main():
     tester.test_users_count_with_filters()
     tester.test_daily_analytics_with_params()
     
+    # Run applications endpoint tests
+    print("\n📝 Testing Applications Endpoints...")
+    tester.test_applications_endpoint()
+    tester.test_applications_count()
+    tester.test_applications_with_filters()
+    tester.test_applications_count_with_filters()
+    
     # Print results
     print("\n" + "=" * 50)
     print(f"📊 Test Results: {tester.tests_passed}/{tester.tests_run} passed")
