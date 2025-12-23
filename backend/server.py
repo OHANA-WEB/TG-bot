@@ -62,6 +62,18 @@ class DashboardStats(BaseModel):
     recent_users: List[BotUser]
     interactions_today: int
     interactions_by_action: dict
+    total_applications: int
+    new_applications: int
+
+class Application(BaseModel):
+    model_config = ConfigDict(extra="ignore")
+    
+    telegram_id: int
+    age: Optional[str] = None
+    shift: Optional[str] = None
+    phone: Optional[str] = None
+    status: Optional[str] = "new"
+    created_at: Optional[str] = None
 
 class StatusCheck(BaseModel):
     model_config = ConfigDict(extra="ignore")
@@ -126,13 +138,19 @@ async def get_dashboard_stats():
     async for doc in action_cursor:
         interactions_by_action[doc["_id"]] = doc["count"]
     
+    # Applications stats
+    total_applications = await db.applications.count_documents({})
+    new_applications = await db.applications.count_documents({"status": "new"})
+    
     return DashboardStats(
         total_users=total_users,
         users_by_country=users_by_country,
         users_by_language=users_by_language,
         recent_users=recent_users,
         interactions_today=interactions_today,
-        interactions_by_action=interactions_by_action
+        interactions_by_action=interactions_by_action,
+        total_applications=total_applications,
+        new_applications=new_applications
     )
 
 @api_router.get("/users", response_model=List[BotUser])
@@ -234,6 +252,48 @@ async def get_bot_status():
         return {"status": "running" if is_running else "stopped", "is_running": is_running}
     except Exception as e:
         return {"status": "unknown", "error": str(e)}
+
+@api_router.get("/applications")
+async def get_applications(
+    skip: int = 0,
+    limit: int = 50,
+    status: Optional[str] = None
+):
+    """Get all applications"""
+    query = {}
+    if status:
+        query["status"] = status
+    
+    cursor = db.applications.find(query, {"_id": 0}).sort("created_at", -1).skip(skip).limit(limit)
+    applications = await cursor.to_list(limit)
+    
+    # Enrich with user data
+    for app in applications:
+        user = await db.bot_users.find_one({"telegram_id": app["telegram_id"]}, {"_id": 0})
+        if user:
+            app["user"] = user
+    
+    return applications
+
+@api_router.get("/applications/count")
+async def get_applications_count(status: Optional[str] = None):
+    """Get applications count"""
+    query = {}
+    if status:
+        query["status"] = status
+    count = await db.applications.count_documents(query)
+    return {"count": count}
+
+@api_router.patch("/applications/{telegram_id}/status")
+async def update_application_status(telegram_id: int, status: str):
+    """Update application status"""
+    result = await db.applications.update_one(
+        {"telegram_id": telegram_id},
+        {"$set": {"status": status, "updated_at": datetime.now(timezone.utc).isoformat()}}
+    )
+    if result.modified_count == 0:
+        raise HTTPException(status_code=404, detail="Application not found")
+    return {"success": True}
 
 @api_router.post("/status", response_model=StatusCheck)
 async def create_status_check(input: StatusCheckCreate):
