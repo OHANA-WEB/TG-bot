@@ -194,6 +194,56 @@ class TelegramBotAPITester:
             params={"days": 14}
         )
 
+    def test_applications_endpoint(self):
+        """Test applications list endpoint"""
+        return self.run_test(
+            "Applications List",
+            "GET",
+            "applications",
+            200
+        )
+
+    def test_applications_count(self):
+        """Test applications count endpoint"""
+        return self.run_test(
+            "Applications Count",
+            "GET",
+            "applications/count",
+            200
+        )
+
+    def test_applications_with_filters(self):
+        """Test applications endpoint with filters"""
+        # Test status filter
+        success1, _ = self.run_test(
+            "Applications with Status Filter",
+            "GET",
+            "applications",
+            200,
+            params={"status": "new"}
+        )
+        
+        # Test pagination
+        success2, _ = self.run_test(
+            "Applications with Pagination",
+            "GET", 
+            "applications",
+            200,
+            params={"skip": 0, "limit": 10}
+        )
+        
+        return success1 and success2
+
+    def test_applications_count_with_filters(self):
+        """Test applications count with filters"""
+        return self.run_test(
+            "Applications Count with Status Filter",
+            "GET",
+            "applications/count", 
+            200,
+            params={"status": "new"}
+        )
+
 def main():
     print("🚀 Starting Telegram HR Bot API Tests")
     print("=" * 50)
