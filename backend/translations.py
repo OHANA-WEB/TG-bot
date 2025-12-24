@@ -55,7 +55,14 @@ Sounds exciting, right? 🎉""",
         "shift_night": "🌙 Night Shift: {time}",
         "video_prompt": "🎬 Watch our vacancy overview video!\n\n👇 Click to watch:\n{video_url}\n\n✅ After watching, confirm below to proceed!",
         "btn_confirm_watched": "✅ I watched it! Continue",
-        "request_contact": "📱 Almost done! 🎉\n\nShare your contact so our HR team can reach you!\n\n👇 Tap the button below:",
+        "contact_intro": """📱 Almost done! Just one more step! 🎉
+
+To connect you with our HR specialist, we need your contact info! 📞
+
+👇 Click the button below to share your phone number — it's quick and easy!
+
+This way, our team can reach out to you ASAP! 🚀""",
+        "request_contact": "👇 Tap the button to share your contact:",
         "btn_share_contact": "📞 Share My Contact",
         "final_summary": """🎉 CONGRATULATIONS! You did it! 🎉
 
@@ -67,6 +74,10 @@ Sounds exciting, right? 🎉""",
 
 ✅ Your info has been sent to our HR team!
 📞 They'll contact you very soon!
+
+⏰ Don't want to wait? You can message us directly:
+👉 @Dima_HR_Job
+👉 @Troian16
 
 Can't wait to have you on the team! 🚀💪""",
         "hr_notification": """🆕 NEW APPLICATION! 🎉
@@ -159,7 +170,14 @@ Ready to be part of something amazing? 💪""",
         "shift_night": "🌙 Нічна: {time}",
         "video_prompt": "🎬 Переглянь наш відеоогляд вакансії!\n\n👇 Натисни, щоб переглянути:\n{video_url}\n\n✅ Після перегляду підтверди нижче!",
         "btn_confirm_watched": "✅ Переглянув! Продовжити",
-        "request_contact": "📱 Майже готово! 🎉\n\nПоділись контактом, щоб наш HR міг зв'язатися!\n\n👇 Натисни кнопку нижче:",
+        "contact_intro": """📱 Майже готово! Залишився останній крок! 🎉
+
+Щоб наш HR-спеціаліст міг з тобою зв'язатися, нам потрібен твій контакт! 📞
+
+👇 Натисни кнопку нижче, щоб поділитися номером телефону — це швидко і просто!
+
+Так наша команда зможе зв'язатися з тобою якнайшвидше! 🚀""",
+        "request_contact": "👇 Натисни кнопку, щоб поділитися контактом:",
         "btn_share_contact": "📞 Поділитися контактом",
         "final_summary": """🎉 ВІТАЄМО! Ти це зробив! 🎉
 
@@ -171,6 +189,10 @@ Ready to be part of something amazing? 💪""",
 
 ✅ Твої дані відправлені HR-команді!
 📞 Вони зв'яжуться з тобою дуже скоро!
+
+⏰ Не хочеш чекати? Напиши нам напряму:
+👉 @Dima_HR_Job
+👉 @Troian16
 
 Чекаємо тебе в команді! 🚀💪""",
         "hr_notification": """🆕 НОВА ЗАЯВКА! 🎉
@@ -263,7 +285,14 @@ Ready to be part of something amazing? 💪""",
         "shift_night": "🌙 Ночная: {time}",
         "video_prompt": "🎬 Посмотри наш видеообзор вакансии!\n\n👇 Нажми, чтобы посмотреть:\n{video_url}\n\n✅ После просмотра подтверди ниже!",
         "btn_confirm_watched": "✅ Посмотрел! Продолжить",
-        "request_contact": "📱 Почти готово! 🎉\n\nПоделись контактом, чтобы наш HR мог связаться!\n\n👇 Нажми кнопку ниже:",
+        "contact_intro": """📱 Почти готово! Остался последний шаг! 🎉
+
+Чтобы наш HR-специалист мог с тобой связаться, нам нужен твой контакт! 📞
+
+👇 Нажми кнопку ниже, чтобы поделиться номером телефона — это быстро и просто!
+
+Так наша команда сможет связаться с тобой как можно скорее! 🚀""",
+        "request_contact": "👇 Нажми кнопку, чтобы поделиться контактом:",
         "btn_share_contact": "📞 Поделиться контактом",
         "final_summary": """🎉 ПОЗДРАВЛЯЕМ! Ты это сделал! 🎉
 
@@ -275,6 +304,10 @@ Ready to be part of something amazing? 💪""",
 
 ✅ Твои данные отправлены HR-команде!
 📞 Они свяжутся с тобой очень скоро!
+
+⏰ Не хочешь ждать? Напиши нам напрямую:
+👉 @Dima_HR_Job
+👉 @Troian16
 
 Ждём тебя в команде! 🚀💪""",
         "hr_notification": """🆕 НОВАЯ ЗАЯВКА! 🎉
@@ -367,7 +400,14 @@ Construye conexiones y dirige los chats en la dirección correcta
         "shift_night": "🌙 Noche: {time}",
         "video_prompt": "🎬 ¡Mira nuestro video de la vacante!\n\n👇 Haz clic para ver:\n{video_url}\n\n✅ ¡Después de ver, confirma abajo!",
         "btn_confirm_watched": "✅ ¡Lo vi! Continuar",
-        "request_contact": "📱 ¡Casi listo! 🎉\n\n¡Comparte tu contacto para que nuestro equipo de HR pueda comunicarse!\n\n👇 Toca el botón de abajo:",
+        "contact_intro": """📱 ¡Casi listo! ¡Solo un paso más! 🎉
+
+¡Para conectarte con nuestro especialista de HR, necesitamos tu contacto! 📞
+
+👇 ¡Haz clic en el botón de abajo para compartir tu número de teléfono — es rápido y fácil!
+
+¡Así nuestro equipo podrá contactarte lo antes posible! 🚀""",
+        "request_contact": "👇 Toca el botón para compartir tu contacto:",
         "btn_share_contact": "📞 Compartir mi contacto",
         "final_summary": """🎉 ¡FELICITACIONES! ¡Lo lograste! 🎉
 
@@ -379,6 +419,10 @@ Construye conexiones y dirige los chats en la dirección correcta
 
 ✅ ¡Tu info ha sido enviada a nuestro equipo de HR!
 📞 ¡Te contactarán muy pronto!
+
+⏰ ¿No quieres esperar? Escríbenos directamente:
+👉 @Dima_HR_Job
+👉 @Troian16
 
 ¡No podemos esperar a tenerte en el equipo! 🚀💪""",
         "hr_notification": """🆕 ¡NUEVA SOLICITUD! 🎉
