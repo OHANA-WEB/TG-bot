@@ -413,7 +413,14 @@ async def handle_callback(update: Update, context: ContextTypes.DEFAULT_TYPE):
     elif data == "video_confirmed":
         await log_interaction(user.id, "video_confirmed")
         
-        # Ask for contact
+        # Show contact intro block first
+        await query.edit_message_text(
+            get_text(current_lang, "contact_intro"),
+            reply_markup=get_info_continue_keyboard(current_lang, "to_contact", "back_to_video")
+        )
+    
+    # ===== STEP 9: CONTACT REQUEST =====
+    elif data == "to_contact":
         await query.edit_message_text(get_text(current_lang, "request_contact"))
         await query.message.reply_text(
             "👇",
@@ -473,6 +480,18 @@ async def handle_callback(update: Update, context: ContextTypes.DEFAULT_TYPE):
         await query.edit_message_text(
             shift_prompt,
             reply_markup=get_shift_keyboard(current_lang, country)
+        )
+    
+    elif data == "back_to_video":
+        user_data = await get_user(user.id)
+        country = user_data.get("country", "ukraine") if user_data else "ukraine"
+        video_url = get_country_video(country)
+        
+        video_text = get_text(current_lang, "video_prompt").format(video_url=video_url)
+        
+        await query.edit_message_text(
+            video_text,
+            reply_markup=get_video_keyboard(current_lang)
         )
     
     elif data == "back_to_main":
